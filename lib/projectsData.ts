@@ -31,8 +31,19 @@ export const projectsData: Project[] = [
   {
     title: 'GaraGest',
     text: 'Aplicación web para la gestión integral de talleres mecánicos. Permite administrar órdenes de trabajo, clientes, vehículos, mecánicos e inventario desde un único panel. Incluye agenda, citas rápidas, control de ITVs y generación de documentos imprimibles. Desarrollada con React, TypeScript y Supabase como backend.',
-    img: '/img/trabajos/programacion/garagest/garagest.webp',
-    coverImg: '/img/trabajos/programacion/garagest/garagest.webp',
+    img: '/img/trabajos/programacion/garagest/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/garagest/screenshot_001.webp',
+      '/img/trabajos/programacion/garagest/screenshot_002.webp',
+      '/img/trabajos/programacion/garagest/screenshot_003.webp',
+      '/img/trabajos/programacion/garagest/screenshot_004.webp',
+      '/img/trabajos/programacion/garagest/screenshot_005.webp',
+      '/img/trabajos/programacion/garagest/screenshot_006.webp',
+      '/img/trabajos/programacion/garagest/screenshot_007.webp',
+      '/img/trabajos/programacion/garagest/screenshot_008.webp',
+      '/img/trabajos/programacion/garagest/screenshot_009.webp',
+      '/img/trabajos/programacion/garagest/screenshot_010.webp'
+    ],
     links: [],
     category: 'web',
     stack: [
@@ -44,6 +55,28 @@ export const projectsData: Project[] = [
       'javascript'
     ],
     selector: 'garagest'
+  },
+  {
+    title: 'AutoReport Pro',
+    text: 'Aplicación web para la creación de informes automáticos de vehículos, optimizando el proceso de documentación y reduciendo el tiempo de trabajo. Permite generar reportes detallados con fotos y descripciones, mejorando la eficiencia en talleres y concesionarios',
+    img: '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_002.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_003.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_004.webp'
+    ],
+    links: [],
+    category: 'web',
+    stack: [
+      'react',
+      'typescript',
+      'tailwind',
+      'supabase',
+      'vite',
+      'javascript'
+    ],
+    selector: 'autoreportpro'
   },
   {
     title: 'tubuenacompra.es',
@@ -168,7 +201,7 @@ export const projectsData: Project[] = [
     ],
     category: 'movil',
     stack: ['dart', 'flutter'],
-    selector: 'operit'
+    selector: 'tallytouch'
   },
   {
     title: 'MediaQuery Sizer',
