@@ -1,4 +1,15 @@
-export const projectsData = [
+export interface Project {
+  title: string;
+  text: string;
+  img: string;
+  coverImg: string | string[];
+  links: string[];
+  category: string;
+  stack: string[];
+  selector: string;
+}
+
+export const projectsData: Project[] = [
   {
     title: 'Workout Creator',
     text: 'Aplicación web para diseñar rutinas de gimnasio personalizadas con una base de datos de más de 1300 ejercicios. La herramienta ha mejorado la productividad de los entrenadores personales, permitiéndoles gestionar a sus clientes de forma más eficiente y agilizar la entrega de rutinas. Su función de exportación a PDF facilita la portabilidad.',
@@ -78,10 +89,43 @@ export const projectsData = [
     selector: 'titoworlddev'
   },
   {
+    title: 'Somni',
+    text: 'Aplicación móvil diseñada como asistente para actividades sociales. Incluye generadores aleatorios para resolver situaciones como sorteos o juegos de mesa, agilizando la organización de eventos y añadiendo un elemento de diversión. Una herramienta práctica que demuestra habilidades en el desarrollo de apps con Flutter.',
+    img: '/img/trabajos/programacion/somni/somni.webp',
+    coverImg: [
+      'https://play-lh.googleusercontent.com/HoKhwWDw8mcoWcabW57ClHIlQlQ07bByW_tVt9bKNZ5egWL_kB6rvxSlq3IBKGx7d-izOzgNx38TXdfGM2Q-7g=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/eNtT1uGL2OFh91JjUgmbgh1OVO5MIIUJ70ljYga-ezesvqBhnqx2MNnT8B6Wc1ikOU8-0r29MR7WVHAzAhIU4A=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/Rq7QoknKuxxCD3d3P1wlX6VjNjAtjUGTUwoBVGlFSlyiWp1vrYDGtDFebggIhtczaOH4uqJOYQjbd3swQtYs=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/zmYkY-RyN21ETAoHIhnmzA2N37m0bjPtp1psb1FnezR7pIQvcjK4e02zNlByLTfFcXwmyBKHKgEOt8Zjnvlr_i4=w2560-h1440-rw'
+    ],
+    links: [
+      'https://play.google.com/store/apps/details?id=com.hayaxelectronics.somni&gl=ES'
+    ],
+    category: 'movil',
+    stack: ['dart', 'flutter'],
+    selector: 'somni'
+  },
+  {
     title: 'Random X App',
     text: 'Aplicación móvil diseñada como asistente para actividades sociales. Incluye generadores aleatorios para resolver situaciones como sorteos o juegos de mesa, agilizando la organización de eventos y añadiendo un elemento de diversión. Una herramienta práctica que demuestra habilidades en el desarrollo de apps con Flutter.',
-    img: '/img/trabajos/programacion/random_x/randomx-presentation.webp',
-    coverImg: '/img/trabajos/programacion/random_x/random-x.webp',
+    img: '/img/trabajos/programacion/random_x/random-x.webp',
+    coverImg: [
+      'https://play-lh.googleusercontent.com/-FkOXcN952wM2IAXRPY9UPS1_unykbjTBS-YCUPR0u4-LrLGq61OBXsZH-BiZWFYiYQlLIvleq0oaWuttqwizw=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/UGIAI3Op3ZjJ8pEA-wavN_VLHseFSkMgBKGuYWhHXR4XS_pw1whRlALmEmd_veauLNYknihNOjAFJ3IBwRXOlg=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/WESIKKUIImehreufYAkjAw7Scb53lMwQypk74X-w2EnF_gVERV-LhEyrZra7Spqw3rosk_wxm9Fv_TiLAexW=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/jepg71BrOGaBGzBraJz8Ta15Fhrx5A5OoS5kfDfgMTBe91f4iIuwoYFgEHjTD1fc08hwsfy6MNUQSfz8DFuVmw=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/k15rNJELM8xoQvnp-R9zU6kS4IxMwRfJzuMN0VUv_K8I_r1NkdiTjNTquY_UC6jo9o8BOKPIcFicH3GjIrlFtg=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/hq-T-MN0RxprtcrAKdQxmRHNI8OCMv5xQxvIyaTAjb0Vjts2z74hfFCaq894l1kN72gaHIFvtAG5MxLqCsbTNw=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/e1moBRPE3sVofwcXEdm8-zW4PWouMUOALk6yQPuOoKl6g4rj4cKDDEVd_meNKclKrVVp56NHL0hlxUWpPcmFpg=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/hpJfxrGjK-NzSej0oJEhldFWYcDblyhRm4gGr7z0ojn7TyOC-jlcejSa49o2frmsGB5WTdiEK2z315xvuQ-N=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/H8GLXMqcUfSjUbKLgL3wU5B6NMv2KTvGlgpljxdGbw-ASQ0Wir1TMpQAYeusJd8s8FqSLQ4vMptC8X5qYWqz=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/jcfy1E4FpXz-EnkvifO46RvbXd_-TtcR349R4pQENz1_QpsSXfDkUqIpnv7ufQ9Z6rhlJtj5LckkYH9SndSfAQ=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/73SpeHb68-0DRsRpmbbOCEuKqKNiRrtCCutCotjVopLXPeyniofLztv6f0Ox3Wy7itecvuhwsnCK8vaKdExIgg=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/NHT89H3ufMymSA7q35VUP77rQLjtVsvzdWmbcm7aiGY4HjLTnUTrUjxGPqN2yBtTpBYlPfZ3W7SMQxjKffU5WJM=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/rr19RbnBep_Bx_PXejnAZ9ylxIyFS6ElZwhU0u7QoE2daaQ_uuHMZmJ6BaKA5Vm2FcA7eGDutnlONQ3V6FeVVQ=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/HvG6W3F7dEw0x4QR5OgfxEoYUHhg_NuRwuKr5-kok8QppcnB4hlY71Db6I8cF_4fybS2PSzX1n4xHWQRB17J=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/2bLGNQsdhQFTWSfhoB5mMMpUIUvR0ORcddjrlLORLx8X3JMgjtHCryyngpK1C-JEFVWuFzNjV5nzGg0v9CsG=w2560-h1440-rw'
+    ],
     links: [
       'https://play.google.com/store/apps/details?id=com.hayaxelectronics.random_x_app&hl=es'
     ],
@@ -92,10 +136,35 @@ export const projectsData = [
   {
     title: 'Operit App',
     text: 'Calculadora móvil con un diseño intuitivo que combina simplicidad y potencia. Ofrece un modo básico para operaciones rápidas y una calculadora científica para usuarios avanzados, adaptándose a distintas necesidades y mejorando la eficiencia en tareas académicas y profesionales. Incluye opciones de personalización y ayuda.',
-    img: '/img/trabajos/programacion/operit/operit-presentation.webp',
-    coverImg: '/img/trabajos/programacion/operit/operit.webp',
+    img: '/img/trabajos/programacion/operit/operit.webp',
+    coverImg: [
+      'https://play-lh.googleusercontent.com/DFRgruZT9pLCGN8nY0in_7Cg-KGPIU2NFFYlQkOHS6zb3LdJLwvFwN4ToyeOkOidzIGdM92Zqd2Ov3V6Y1BF4A=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/cc7f4lhLsGrCH0qnSoaZNZVrPzmMdm9PqgFjkg8aa15uJpMH6qjTxlcEX-bLmKCihWqr-tTrg3rEnDhxYkdTZm4=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/MpuaB-9fD6DtEmZMbCwtra-rB04-FovTUQHw1pezE-n5Zzpz5GZXqJ4illutLtw5a0NWXecLnG3-jI5ZN34r4g=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/7_h0AkSEk5IE4Q5onEmEjcIunIM65os4aL4SbGu_8oNHz1Cr-B0NwkW6OR0urAfnwztlCVBG8wHVXb0ZIHDwuqk=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/6l5Fv6xUmqQQprClZKAF1rd8IjY93XOnxOcvTWRQ37JlUDStXzfKE8BZgz-l_IByqPizAgt4CquGFlBe105KEA=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/ryXepcIKUrR4tw4e-pWOQnry9iUNrRAq7LtrpmD92jCxb46Dce6WOYq9NmJFgL11ms7c2ye7_PCWrbI2cGAtxQ=w2560-h1440-rw'
+    ],
     links: [
       'https://play.google.com/store/apps/details?id=com.hayaxelectronics.operit&gl=ES'
+    ],
+    category: 'movil',
+    stack: ['dart', 'flutter'],
+    selector: 'operit'
+  },
+  {
+    title: 'TallyTouch',
+    text: 'Calculadora móvil con un diseño intuitivo que combina simplicidad y potencia. Ofrece un modo básico para operaciones rápidas y una calculadora científica para usuarios avanzados, adaptándose a distintas necesidades y mejorando la eficiencia en tareas académicas y profesionales. Incluye opciones de personalización y ayuda.',
+    img: 'https://play-lh.googleusercontent.com/a1E6DNCcKdvrFSPvXWpU_VLTM7r8-9kzXOGBP54Ub01raDOFGqnvympysu1rIjdkQTkrtyCNFP0UYBOs89ZjjQ=w416-h235-rw',
+    coverImg: [
+      'https://play-lh.googleusercontent.com/N10Tb7Oom6czAY-57N1cxD_vBxJPNysFBwArEzz8PyEOlOhQYdkMOGeabkdl-9GhNQr_7u1wYbRweOBk2bZyVw=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/Qh21prw9kEwxCU2pY87O1OT_eaMsiRCk9D7ztQmLoydQygedstWDpOuL8_7B1LvyWXx8p0XscyG8j7SCvSK1=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/FISX_xu7lo9PkvK_o8g49E4ro3vDD4LaxfC27O4GO4i0X5SpRYlILi-OLTWSYF9ZscFF6GQ7XlAHNjbBwgbmcyU=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/3aFQZjTrSBnaMdwfDgwGSVmlqPlEu--MAsuoYY7MPetcXnWBramKPuQ7gPy5L95QaHqSSk6IaqDTEj4Uha11HQ=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/xF3-93rEef-L4LNV_2NpXVxin80qCsD--_r5zfggiHgqFf5Du_T0XO0rt9R09XTGYTQIeL6oN5MTfXu98lAF=w2560-h1440-rw'
+    ],
+    links: [
+      'https://play.google.com/store/apps/details?id=com.hayaxelectronics.tallytouch&gl=ES'
     ],
     category: 'movil',
     stack: ['dart', 'flutter'],
@@ -162,56 +231,6 @@ export const projectsData = [
       'javascript'
     ],
     selector: 'giffy'
-  },
-  {
-    title: 'Dreadful Cherry Tomatoes',
-    text: 'Aplicación web desarrollada como parte de un reto de programación para un proceso de selección. El proyecto consume una API de películas para mostrarlas y permitir búsquedas por título. Demuestra mi capacidad para trabajar bajo presión, cumplir con requisitos específicos y entregar un producto funcional y pulido en un tiempo limitado.',
-    img: 'https://raw.githubusercontent.com/titoworlddev/dreadful-cherry-tomatoes/main/dreadful-cherry-tomatoes-movies.webp',
-    coverImg:
-      'https://raw.githubusercontent.com/titoworlddev/dreadful-cherry-tomatoes/main/dreadful-cherry-tomatoes-movies.webp',
-    links: [
-      'https://github.com/titoworlddev/dreadful-cherry-tomatoes',
-      'https://dreadfulcherrytomatoes.netlify.app/'
-    ],
-    category: 'web',
-    stack: ['react', 'sass', 'html', 'css', 'javascript'],
-    selector: 'dreadfulcherrytomatoes'
-  },
-  {
-    title: 'Blog',
-    text: 'Proyecto personal desarrollado con el objetivo de aprender Astro, una tecnología moderna para la construcción de sitios web rápidos. Siguiendo la documentación oficial, he implementado un blog funcional que demuestra mi iniciativa para adquirir nuevas habilidades y mantenerme actualizado con las tendencias del desarrollo web.',
-    img: 'https://github.com/titoworlddev/blog-astro-tutorial/blob/main/screenshot2.jpg?raw=true',
-    coverImg:
-      'https://github.com/titoworlddev/blog-astro-tutorial/blob/main/screenshot1.jpg?raw=true',
-    links: [
-      'https://github.com/titoworlddev/blog-astro-tutorial',
-      'https://blog-titoworlddev.netlify.app/'
-    ],
-    category: 'web',
-    stack: ['astro', 'html', 'css', 'javascript'],
-    selector: 'blog'
-  },
-  {
-    title: 'Flutter state BLoC',
-    text: 'Proyecto técnico enfocado en la implementación del patrón BLoC en Flutter. La aplicación simula la creación y actualización de perfiles de usuario, demostrando un conocimiento profundo de la gestión de estado, la inmutabilidad y la arquitectura de aplicaciones complejas en Flutter.',
-    img: 'https://github.com/titoworlddev/flutter_state_bloc/blob/master/screenshot-full.jpg?raw=true',
-    coverImg:
-      'https://github.com/titoworlddev/flutter_state_bloc/blob/master/screenshot-full.jpg?raw=true',
-    links: ['https://github.com/titoworlddev/flutter_state_bloc'],
-    category: 'movil',
-    stack: ['dart', 'flutter'],
-    selector: 'flutterbloc'
-  },
-  {
-    title: 'News app provider',
-    text: 'Aplicación de noticias desarrollada en Flutter para practicar la integración con APIs y la gestión de estado mediante Provider. El proyecto incluye funcionalidades como navegación por pestañas, temas personalizados y conversión de datos JSON, mostrando un conjunto de habilidades prácticas en el desarrollo móvil.',
-    img: 'https://github.com/titoworlddev/newsapp_provider/blob/master/screenshot-full.jpg?raw=true',
-    coverImg:
-      'https://github.com/titoworlddev/newsapp_provider/blob/master/screenshot-full.jpg?raw=true',
-    links: ['https://github.com/titoworlddev/newsapp_provider'],
-    category: 'movil',
-    stack: ['dart', 'flutter'],
-    selector: 'newsapp'
   },
   {
     title: 'FilMe',
