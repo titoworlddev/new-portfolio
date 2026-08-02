@@ -413,7 +413,7 @@ export default function Portfolio() {
                 size="lg"
                 onClick={handleDownloadCV}
                 disabled={isGeneratingCV}
-                className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white border-0 rounded-lg disabled:opacity-50"
+                className="bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 text-white border-0 rounded-lg disabled:opacity-50"
               >
                 <Download className="mr-2 h-4 w-4" />
                 {isGeneratingCV ? 'Generando CV...' : 'Descarga mi CV'}
@@ -529,7 +529,7 @@ export default function Portfolio() {
                                 'noopener,noreferrer'
                               )
                             }
-                            className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white border-0 rounded-lg"
+                            className="bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 text-white border-0 rounded-lg"
                           >
                             Ver certificado
                           </Button>
@@ -646,7 +646,7 @@ export default function Portfolio() {
                     type="submit"
                     size="lg"
                     disabled={isPending}
-                    className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white border-0 px-8 sm:px-12 w-full sm:w-auto disabled:opacity-50 rounded-lg"
+                    className="bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-600 hover:to-emerald-600 text-white border-0 px-8 sm:px-12 w-full sm:w-auto disabled:opacity-50 rounded-lg"
                   >
                     {isPending ? 'Enviando...' : 'Enviar'}
                   </Button>
