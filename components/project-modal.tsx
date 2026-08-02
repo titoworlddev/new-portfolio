@@ -1,5 +1,11 @@
 'use client';
-import { Dialog, DialogContent, DialogOverlay } from '@/components/ui/dialog';
+import {
+  Dialog,
+  DialogContent,
+  DialogOverlay,
+  DialogTitle,
+  DialogDescription
+} from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import {
@@ -81,9 +87,12 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
       >
         {/* Fixed Header - Mobile First */}
         <div className="flex items-center justify-between p-4 sm:p-6 border-b border-slate-700/50 flex-shrink-0">
-          <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-teal-400 pr-4 leading-tight">
+          <DialogTitle className="text-lg sm:text-xl md:text-2xl font-bold text-teal-400 pr-4 leading-tight">
             {project.title}
-          </h2>
+          </DialogTitle>
+          <DialogDescription className="sr-only">
+            Detalles del proyecto {project.title}
+          </DialogDescription>
           <Button
             variant="ghost"
             size="sm"
