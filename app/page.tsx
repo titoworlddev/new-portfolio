@@ -401,7 +401,7 @@ export default function Portfolio() {
               SOBRE MÍ
             </h2>
             <div className="space-y-4 sm:space-y-6 text-base sm:text-lg text-slate-300 leading-relaxed">
-              <p>{personalData.summary}</p>
+              <p className="whitespace-pre-line">{personalData.summary}</p>
               <p className="text-lg sm:text-xl font-semibold text-teal-400">
                 Si quieres conocer más detalles sobre mi trayectoria
                 profesional, puedes descargar mi CV.
@@ -664,7 +664,10 @@ export default function Portfolio() {
             <Card className="p-6 sm:p-8 bg-slate-800/30 backdrop-blur-sm border-slate-700/50 rounded-xl">
               <form action={formAction} className="space-y-6">
                 {/* Anti-spam: Honeypot field - hidden from humans, bots fill it */}
-                <div className="absolute -left-[9999px] opacity-0 h-0 overflow-hidden" aria-hidden="true">
+                <div
+                  className="absolute -left-[9999px] opacity-0 h-0 overflow-hidden"
+                  aria-hidden="true"
+                >
                   <label htmlFor="website">Website (leave empty)</label>
                   <input
                     type="text"
@@ -675,8 +678,12 @@ export default function Portfolio() {
                   />
                 </div>
                 {/* Anti-spam: Timestamp to verify minimum time */}
-                <input type="hidden" name="_formLoadTime" value={formLoadTime} />
-                
+                <input
+                  type="hidden"
+                  name="_formLoadTime"
+                  value={formLoadTime}
+                />
+
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-medium text-slate-300">

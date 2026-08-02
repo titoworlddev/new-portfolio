@@ -24,11 +24,11 @@ export const personalData = {
 
   // Descripción para el hero de la web
   heroDescription:
-    'Desarrollador FullStack con más de 3 años de experiencia creando soluciones web y móviles robustas. Especializado en React, Vue.js y Flutter, con un enfoque sólido en la experiencia de usuario y arquitecturas escalables.',
+    'Empecé arreglando coches y acabé programando las herramientas que el taller necesitaba. +5 años desarrollando aplicaciones web y móviles con React, TypeScript y Flutter, e integrando IA tanto en mi flujo de trabajo como dentro del producto.',
 
   // Resumen profesional para el CV y sección "Sobre mí"
   summary:
-    'Me especializo en desarrollo FullStack para Web y Móvil, con una sólida base en tecnologías modernas y metodologías ágiles. Mi experiencia abarca desde aplicaciones web complejas hasta soluciones móviles multiplataforma. He trabajado en proyectos diversos que me han permitido perfeccionar mis habilidades en React, Vue.js y Flutter, siempre enfocándome en crear experiencias de usuario excepcionales y código mantenible. Mi pasión por la tecnología me impulsa a mantenerme actualizado con las últimas tendencias del sector, lo que me permite aportar soluciones innovadoras y eficientes en cada proyecto.',
+    'Soy desarrollador FullStack autodidacta. Vengo de la automoción: era mecánico, y empecé a programar porque veía a diario procesos que se podían resolver mejor con software. De ahí salieron mis proyectos más sólidos, como un sistema de gestión integral de taller y una herramienta que automatiza los informes de reparación con IA. \n\nTrabajo sobre todo con React, TypeScript y Next.js en web, y con Flutter en móvil, apoyándome en Supabase y Node.js en el backend. Me interesa el detalle: que la interfaz se entienda sola y que el código siga siendo legible dentro de seis meses. \n\nUso herramientas de desarrollo asistido por IA (Claude Code, Codex, OpenCode, Cursor...) de forma habitual, pero guiándolas con especificaciones claras y revisando lo que producen. \nTambién integro modelos de IA dentro de las aplicaciones cuando aportan algo real al usuario, no por añadir la etiqueta. \n\nSigo aprendiendo por mi cuenta desde 2020 y no tengo intención de parar.',
 
   // Educación
   education: [
