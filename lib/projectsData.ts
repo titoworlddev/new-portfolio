@@ -11,6 +11,33 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    title: 'Trillo Budget',
+    text: 'Aplicación web para gestionar presupuestos personales de forma sencilla y eficiente. Permite crear categorías, asignar gastos y obtener informes detallados sobre el uso del dinero.',
+    img: '/img/trabajos/programacion/trillo-budget/social-preview.webp',
+    coverImg: [
+      '/img/trabajos/programacion/trillo-budget/screenshot_001.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_002.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_003.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_004.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_005.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_006.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_007.webp',
+      '/img/trabajos/programacion/trillo-budget/screenshot_008.webp'
+    ],
+    links: ['https://trillobudget.com'],
+    category: 'web',
+    stack: [
+      'react',
+      'nextjs',
+      'tailwind',
+      'redux',
+      'html',
+      'css',
+      'javascript'
+    ],
+    selector: 'trillo-budget'
+  },
+  {
     title: 'Workout Creator',
     text: 'Aplicación web para diseñar rutinas de gimnasio personalizadas con una base de datos de más de 1300 ejercicios. La herramienta ha mejorado la productividad de los entrenadores personales, permitiéndoles gestionar a sus clientes de forma más eficiente y agilizar la entrega de rutinas. Su función de exportación a PDF facilita la portabilidad.',
     img: '/img/trabajos/programacion/workout-creator/screenshot.jpg',
