@@ -6,6 +6,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Card } from '@/components/ui/card';
 import { ProjectModal } from '@/components/project-modal';
+import { SkillGrid } from '@/components/skill-grid';
 import {
   Github,
   Linkedin,
@@ -432,126 +433,24 @@ export default function Portfolio() {
           </div>
 
           <div className="space-y-8 sm:space-y-12">
-            {/* Web Skills */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-4 sm:mb-6 underline decoration-teal-400">
-                Web
-              </h3>
-              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
-                {skills.web.skills.map(({ title, img }, index) => (
-                  <div
-                    key={title}
-                    className="flex flex-col items-center p-3 sm:p-4 bg-slate-800/30 backdrop-blur-sm border border-slate-700/50 rounded-lg hover:border-teal-400/50 transition-all duration-300 group"
-                  >
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${img}`}
-                      alt={`${title} logo`}
-                      className="size-11 mb-2 group-hover:scale-110 transition-transform"
-                    />
-                    <span className="text-xs sm:text-xs text-slate-300 text-center font-medium">
-                      {title}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Mobile Skills */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-4 sm:mb-6 underline decoration-teal-400">
-                Móvil
-              </h3>
-              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
-                {skills.mobile.skills.map(({ title, img }, index) => (
-                  <div
-                    key={title}
-                    className="flex flex-col items-center p-3 sm:p-4 bg-slate-800/30 backdrop-blur-sm border border-slate-700/50 rounded-lg hover:border-teal-400/50 transition-all duration-300 group"
-                  >
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${img}`}
-                      alt={`${title} logo`}
-                      className="size-11 mb-2 group-hover:scale-110 transition-transform"
-                    />
-                    <span className="text-xs sm:text-xs text-slate-300 text-center font-medium">
-                      {title}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Mobile Skills */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-4 sm:mb-6 underline decoration-teal-400">
-                Bases de datos y servidor
-              </h3>
-              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
-                {skills.database.skills.map(({ title, img }, index) => (
-                  <div
-                    key={title}
-                    className="flex flex-col items-center p-3 sm:p-4 bg-slate-800/30 backdrop-blur-sm border border-slate-700/50 rounded-lg hover:border-teal-400/50 transition-all duration-300 group"
-                  >
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${img}`}
-                      alt={`${title} logo`}
-                      className="size-11 mb-2 group-hover:scale-110 transition-transform"
-                    />
-                    <span className="text-xs sm:text-xs text-slate-300 text-center font-medium">
-                      {title}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Utility Skills */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-4 sm:mb-6 underline decoration-teal-400">
-                Utilidades
-              </h3>
-              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
-                {skills.utilities.skills.map(({ title, img }, index) => (
-                  <div
-                    key={title}
-                    className="flex flex-col items-center p-3 sm:p-4 bg-slate-800/30 backdrop-blur-sm border border-slate-700/50 rounded-lg hover:border-teal-400/50 transition-all duration-300 group"
-                  >
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${img}`}
-                      alt={`${title} logo`}
-                      className="size-11 mb-2 group-hover:scale-110 transition-transform"
-                    />
-                    <span className="text-xs sm:text-xs text-slate-300 text-center font-medium">
-                      {title}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Design Skills */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-4 sm:mb-6 underline decoration-teal-400">
-                Diseño
-              </h3>
-              <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-4 sm:gap-6">
-                {skills.design.skills.map(({ title, img }, index) => (
-                  <div
-                    key={title}
-                    title={title}
-                    className="flex flex-col items-center p-3 sm:p-4 bg-slate-800/30 backdrop-blur-sm border border-slate-700/50 rounded-lg hover:border-teal-400/50 transition-all duration-300 group"
-                  >
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${img}`}
-                      alt={`${title} logo`}
-                      className="size-11 mb-2 group-hover:scale-110 transition-transform"
-                    />
-                    <span className="text-xs sm:text-xs text-slate-300 text-center font-medium">
-                      {title}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
+            <SkillGrid title={skills.web.name} skills={skills.web.skills} />
+            <SkillGrid
+              title={skills.mobile.name}
+              skills={skills.mobile.skills}
+            />
+            <SkillGrid
+              title={skills.database.name}
+              skills={skills.database.skills}
+            />
+            <SkillGrid title={skills.ia.name} skills={skills.ia.skills} />
+            <SkillGrid
+              title={skills.utilities.name}
+              skills={skills.utilities.skills}
+            />
+            <SkillGrid
+              title={skills.design.name}
+              skills={skills.design.skills}
+            />
           </div>
         </div>
       </section>

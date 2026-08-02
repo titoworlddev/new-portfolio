@@ -27,6 +27,10 @@ export const skills = {
         img: 'vuejs/vuejs-original.svg'
       },
       {
+        title: 'Next.js',
+        img: 'nextjs/nextjs-original.svg'
+      },
+      {
         title: 'Astro',
         img: 'astro/astro-original.svg'
       },
@@ -55,7 +59,7 @@ export const skills = {
         img: 'redux/redux-original.svg'
       },
       {
-        title: 'ViteJS',
+        title: 'Vite.js',
         img: 'vitejs/vitejs-original.svg'
       }
     ]
@@ -89,7 +93,7 @@ export const skills = {
         img: 'mysql/mysql-original-wordmark.svg'
       },
       {
-        title: 'PostrgeSQL',
+        title: 'PostgreSQL',
         img: 'postgresql/postgresql-original-wordmark.svg'
       },
       {
@@ -99,6 +103,39 @@ export const skills = {
       {
         title: 'Firebase',
         img: 'firebase/firebase-original.svg'
+      },
+      {
+        title: 'Supabase',
+        img: 'supabase/supabase-original.svg'
+      }
+    ]
+  },
+  ia: {
+    name: 'Inteligencia Artificial',
+    skills: [
+      {
+        title: 'OpenAI API',
+        img: 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/openai-light.svg'
+      },
+      {
+        title: 'OpenRouter API',
+        img: 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/open-router-dark.svg'
+      },
+      {
+        title: 'OpenCode',
+        img: 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/opencode-light.svg'
+      },
+      {
+        title: 'Claude Code',
+        img: 'https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/claude-ai.svg'
+      },
+      {
+        title: 'Codex',
+        img: 'https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/codex-color.svg'
+      },
+      {
+        title: 'Cursor',
+        img: 'https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/cursor.svg'
       }
     ]
   },
@@ -142,7 +179,7 @@ export const skills = {
       {
         title: 'Catalán',
         level: 'Alto'
-      },
+      }
     ]
   }
 };
