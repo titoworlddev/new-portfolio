@@ -2,12 +2,43 @@
 import { Dialog, DialogContent, DialogOverlay } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+  useCarousel
+} from '@/components/ui/carousel';
 import { ExternalLink, Github, X } from 'lucide-react';
+import type { Project } from '@/lib/projectsData';
 
 interface ProjectModalProps {
-  project: any;
+  project: Project | null;
   isOpen: boolean;
   onClose: () => void;
+}
+
+function CarouselDots() {
+  const { selectedIndex, scrollSnaps, scrollTo } = useCarousel();
+
+  return (
+    <div className="flex justify-center gap-1.5 pt-3">
+      {scrollSnaps.map((_, index) => (
+        <button
+          key={index}
+          type="button"
+          onClick={() => scrollTo(index)}
+          aria-label={`Ir a la imagen ${index + 1}`}
+          className={`h-1.5 rounded-full transition-all ${
+            index === selectedIndex
+              ? 'w-4 bg-teal-400'
+              : 'w-1.5 bg-slate-500/50 hover:bg-slate-400/60'
+          }`}
+        />
+      ))}
+    </div>
+  );
 }
 
 const techColors: { [key: string]: string } = {
@@ -35,6 +66,12 @@ const techColors: { [key: string]: string } = {
 export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
   if (!project) return null;
 
+  const images = (
+    Array.isArray(project.coverImg)
+      ? project.coverImg
+      : [project.coverImg || project.img]
+  ).filter(Boolean);
+
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogOverlay className="bg-black/5 backdrop-blur-sm" />
@@ -59,11 +96,30 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
 
         {/* Fixed Image - Responsive */}
         <div className="relative overflow-hidden flex-shrink-0 px-4 sm:px-6">
-          <img
-            src={project.coverImg || project.img}
-            alt={project.title}
-            className="w-full h-40 sm:h-48 md:h-64 object-cover object-top position-top rounded-lg sm:rounded-xl"
-          />
+          {images.length > 1 ? (
+            <Carousel className="w-full">
+              <CarouselContent>
+                {images.map((src, index) => (
+                  <CarouselItem key={`${src}-${index}`}>
+                    <img
+                      src={src}
+                      alt={`${project.title} - captura ${index + 1}`}
+                      className="w-full h-40 sm:h-48 md:h-64 object-contain bg-slate-900/40 rounded-lg sm:rounded-xl"
+                    />
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+              <CarouselPrevious className="left-3 bg-slate-700/50 border-slate-600/50 text-white hover:bg-slate-700/80 hover:text-white" />
+              <CarouselNext className="right-3 bg-slate-700/50 border-slate-600/50 text-white hover:bg-slate-700/80 hover:text-white" />
+              <CarouselDots />
+            </Carousel>
+          ) : (
+            <img
+              src={images[0]}
+              alt={project.title}
+              className="w-full h-40 sm:h-48 md:h-64 object-cover object-top position-top rounded-lg sm:rounded-xl"
+            />
+          )}
         </div>
 
         {/* Fixed Tech Stack - Mobile Optimized */}
