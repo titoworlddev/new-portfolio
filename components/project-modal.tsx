@@ -66,7 +66,12 @@ const techColors: { [key: string]: string } = {
   testinglibrary: 'bg-green-600/20 text-green-300 border-green-600/30',
   jest: 'bg-red-600/20 text-red-300 border-red-600/30',
   styledcomponents: 'bg-pink-600/20 text-pink-300 border-pink-600/30',
-  liquid: 'bg-indigo-600/20 text-indigo-300 border-indigo-600/30'
+  liquid: 'bg-indigo-600/20 text-indigo-300 border-indigo-600/30',
+  supabase: 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30',
+  nextjs: 'bg-white/10 text-white border-white/20',
+  nodejs: 'bg-green-700/20 text-green-400 border-green-700/30',
+  express: 'bg-gray-800/20 text-gray-300 border-gray-800/30',
+  mongodb: 'bg-green-600/20 text-green-400 border-green-600/30'
 };
 
 export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {

@@ -26,15 +26,7 @@ export const projectsData: Project[] = [
     ],
     links: ['https://trillobudget.com'],
     category: 'web',
-    stack: [
-      'react',
-      'nextjs',
-      'tailwind',
-      'redux',
-      'html',
-      'css',
-      'javascript'
-    ],
+    stack: ['astro', 'html', 'css', 'javascript', 'tailwind', 'supabase'],
     selector: 'trillo-budget'
   },
   {
@@ -51,7 +43,8 @@ export const projectsData: Project[] = [
       'redux',
       'html',
       'css',
-      'javascript'
+      'javascript',
+      'supabase'
     ],
     selector: 'workout-creator'
   },
@@ -147,6 +140,19 @@ export const projectsData: Project[] = [
     category: 'web',
     stack: ['react', 'sass', 'html', 'css', 'javascript'],
     selector: 'titoworlddev'
+  },
+  {
+    title: 'PixelDiet',
+    text: 'Aplicacion web para la compresión de imagenes, que permite a los usuarios reducir el tamaño de sus archivos sin perder calidad. Ofrece una interfaz intuitiva y rápida, optimizando la experiencia del usuario en la gestión de imágenes para web y redes sociales.',
+    img: '/img/trabajos/programacion/pixeldiet/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/pixeldiet/screenshot_001.webp',
+      '/img/trabajos/programacion/pixeldiet/screenshot_002.webp'
+    ],
+    links: ['https://pixeldiet.vercel.app/'],
+    category: 'web',
+    stack: ['vue', 'html', 'css', 'javascript', 'tailwind'],
+    selector: 'pixeldiet'
   },
   {
     title: 'Somni',
