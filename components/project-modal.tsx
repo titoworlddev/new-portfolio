@@ -62,6 +62,8 @@ const techColors: { [key: string]: string } = {
   mongodb: 'bg-green-600/20 text-green-400 border-green-600/30',
   nextjs: 'bg-white/10 text-white border-white/20',
   nodejs: 'bg-green-700/20 text-green-400 border-green-700/30',
+  'openai-api': 'bg-teal-600/20 text-teal-400 border-teal-600/30',
+  'openrouter-api': 'bg-fuchsia-500/20 text-fuchsia-400 border-fuchsia-500/30',
   react: 'bg-blue-500/20 text-blue-400 border-blue-500/30',
   reactcontext: 'bg-blue-700/20 text-blue-300 border-blue-700/30',
   reactnative: 'bg-sky-500/20 text-sky-400 border-sky-500/30',

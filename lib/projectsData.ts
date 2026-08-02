@@ -69,7 +69,7 @@ export const projectsData: Project[] = [
   },
   {
     title: 'AutoReport Pro',
-    text: 'Aplicación web para la creación de informes automáticos de vehículos, optimizando el proceso de documentación y reduciendo el tiempo de trabajo. Permite generar reportes detallados con fotos y descripciones, mejorando la eficiencia en talleres y concesionarios',
+    text: 'Aplicación web que automatiza la creación de informes de vehículos integrando un modelo de IA que redacta el diagnóstico a partir de los datos y fotos introducidos. Reduce un proceso manual y repetitivo a unos minutos, generando reportes detallados listos para entregar en talleres y concesionarios. Desarrollada con Next.js, TypeScript y Tailwind CSS, integrando APIs de OpenAI (originalmente) y OpenRouter (actualmente) para la generación de contenido automatizado.',
     img: '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
     coverImg: [
       '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
@@ -84,6 +84,8 @@ export const projectsData: Project[] = [
       'typescript',
       'tailwind',
       'supabase',
+      'openai-api',
+      'openrouter-api',
       'vite',
       'html',
       'css',
@@ -107,6 +109,7 @@ export const projectsData: Project[] = [
       'css',
       'typescript',
       'supabase',
+      'openrouter-api',
       'vite'
     ],
     selector: 'workout-creator'
