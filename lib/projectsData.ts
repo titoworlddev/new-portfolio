@@ -26,27 +26,16 @@ export const projectsData: Project[] = [
     ],
     links: ['https://trillobudget.com'],
     category: 'web',
-    stack: ['astro', 'html', 'css', 'javascript', 'tailwind', 'supabase'],
-    selector: 'trillo-budget'
-  },
-  {
-    title: 'Workout Creator',
-    text: 'Aplicación web para diseñar rutinas de gimnasio personalizadas con una base de datos de más de 1300 ejercicios. La herramienta ha mejorado la productividad de los entrenadores personales, permitiéndoles gestionar a sus clientes de forma más eficiente y agilizar la entrega de rutinas. Su función de exportación a PDF facilita la portabilidad.',
-    img: '/img/trabajos/programacion/workout-creator/screenshot.jpg',
-    coverImg: '/img/trabajos/programacion/workout-creator/screenshot.jpg',
-    links: ['https://workoutcreator-beta.netlify.app/'],
-    category: 'web',
     stack: [
-      'react',
-      'nextjs',
-      'tailwind',
-      'redux',
+      'astro',
       'html',
       'css',
-      'javascript',
-      'supabase'
+      'typescript',
+      'tailwind',
+      'supabase',
+      'vite'
     ],
-    selector: 'workout-creator'
+    selector: 'trillo-budget'
   },
   {
     title: 'GaraGest',
@@ -72,7 +61,9 @@ export const projectsData: Project[] = [
       'tailwind',
       'supabase',
       'vite',
-      'javascript'
+      'html',
+      'css',
+      'typescript'
     ],
     selector: 'garagest'
   },
@@ -89,14 +80,65 @@ export const projectsData: Project[] = [
     links: [],
     category: 'web',
     stack: [
-      'react',
+      'nextjs',
       'typescript',
       'tailwind',
       'supabase',
       'vite',
-      'javascript'
+      'html',
+      'css',
+      'typescript'
     ],
     selector: 'autoreportpro'
+  },
+  {
+    title: 'Workout Creator',
+    text: 'Aplicación web para diseñar rutinas de gimnasio personalizadas con una base de datos de más de 1300 ejercicios. La herramienta ha mejorado la productividad de los entrenadores personales, permitiéndoles gestionar a sus clientes de forma más eficiente y agilizar la entrega de rutinas. Su función de exportación a PDF facilita la portabilidad.',
+    img: '/img/trabajos/programacion/workout-creator/screenshot.jpg',
+    coverImg: '/img/trabajos/programacion/workout-creator/screenshot.jpg',
+    links: ['https://workoutcreator-beta.netlify.app/'],
+    category: 'web',
+    stack: [
+      'react',
+      'nextjs',
+      'tailwind',
+      'redux',
+      'html',
+      'css',
+      'typescript',
+      'supabase',
+      'vite'
+    ],
+    selector: 'workout-creator'
+  },
+  {
+    title: 'Maru Mejuto',
+    text: 'Portfolio web de la artista Maru Mejuto, que destaca por su diseño minimalista y elegante. La página permite a los visitantes explorar su obra de manera intuitiva, con una navegación fluida y una presentación visualmente atractiva. Incluye la creación de un panel de administración para que la artista pueda gestionar su contenido de manera autónoma, reflejando un enfoque centrado en la experiencia del usuario y la facilidad de uso.',
+    img: '/img/trabajos/programacion/maru-mejuto/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/maru-mejuto/screenshot_001.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_002.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_003.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_004.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_005.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_006.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_007.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_008.webp',
+      '/img/trabajos/programacion/maru-mejuto/screenshot_009.webp'
+    ],
+    links: ['https://marumejuto.com/'],
+    category: 'web',
+    stack: [
+      'react',
+      'nextjs',
+      'tailwind',
+      'html',
+      'css',
+      'typescript',
+      'supabase',
+      'vite'
+    ],
+    selector: 'workout-creator'
   },
   {
     title: 'tubuenacompra.es',
@@ -138,7 +180,7 @@ export const projectsData: Project[] = [
     coverImg: '/img/screenshot.webp',
     links: ['https://github.com/titoworlddev/new-portfolio'],
     category: 'web',
-    stack: ['react', 'sass', 'html', 'css', 'javascript'],
+    stack: ['react', 'sass', 'html', 'css', 'typescript'],
     selector: 'titoworlddev'
   },
   {
@@ -168,7 +210,7 @@ export const projectsData: Project[] = [
       'https://play.google.com/store/apps/details?id=com.hayaxelectronics.somni&gl=ES'
     ],
     category: 'movil',
-    stack: ['dart', 'flutter'],
+    stack: ['react-native', 'expo', 'css', 'typescript'],
     selector: 'somni'
   },
   {
