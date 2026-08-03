@@ -194,7 +194,10 @@ export const projectsData: Project[] = [
       '/img/trabajos/programacion/pixeldiet/screenshot_001.webp',
       '/img/trabajos/programacion/pixeldiet/screenshot_002.webp'
     ],
-    links: ['https://pixeldiet.vercel.app/'],
+    links: [
+      'https://github.com/titoworlddev/pixeldiet',
+      'https://pixeldiet.vercel.app/'
+    ],
     category: 'web',
     stack: ['vue', 'html', 'css', 'javascript', 'tailwind'],
     selector: 'pixeldiet'
