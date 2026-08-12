@@ -204,7 +204,7 @@ export const projectsData: Project[] = [
   },
   {
     title: 'Somni',
-    text: 'Aplicación móvil diseñada como asistente para actividades sociales. Incluye generadores aleatorios para resolver situaciones como sorteos o juegos de mesa, agilizando la organización de eventos y añadiendo un elemento de diversión. Una herramienta práctica que demuestra habilidades en el desarrollo de apps con Flutter.',
+    text: 'Aplicación móvil para la ayuda en la relajación y el sueño, ofreciendo una variedad de sonidos y música ambiental. La app permite a los usuarios personalizar su experiencia auditiva para mejorar la calidad del sueño y reducir el estrés, demostrando habilidades en el desarrollo de aplicaciones móviles con React Native y Expo.',
     img: '/img/trabajos/programacion/somni/somni.webp',
     coverImg: [
       'https://play-lh.googleusercontent.com/HoKhwWDw8mcoWcabW57ClHIlQlQ07bByW_tVt9bKNZ5egWL_kB6rvxSlq3IBKGx7d-izOzgNx38TXdfGM2Q-7g=w2560-h1440-rw',
