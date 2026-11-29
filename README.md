@@ -70,7 +70,7 @@ portfolio-redesign/
 │   ├── skills.js               # Datos de habilidades
 │   ├── projectsData.js         # Información de proyectos
 │   ├── coursesAndCertifications.js # Cursos y certificaciones
-│   ├── linkTree.js             # Enlaces para link tree
+│   ├── linkTree.ts             # Catálogo de aplicaciones, productos y servicios
 │   └── utils.ts                # Utilidades generales
 ├── public/                      # Archivos estáticos
 │   ├── img/                    # Imágenes
@@ -145,7 +145,9 @@ theme: {
 - **Proyectos**: Edita `lib/projectsData.js`
 - **Habilidades**: Modifica `lib/skills.js`
 - **Cursos**: Actualiza `lib/coursesAndCertifications.js`
-- **Enlaces**: Cambia `lib/linkTree.js`
+- **Aplicaciones, productos y servicios.** Añade una ficha a `items` en el apartado correspondiente de `lib/linkTree.ts`. Cada ficha lleva `id`, `title`, `href` y `actionLabel`. Puedes añadir `description` y una portada con `image`. Los apartados aparecen cuando tienen alguna ficha.
+- **Destacados.** Pon `featured: true` en la ficha o en las opciones de la aplicación. Aparecerá en «Destacados» y en su categoría. Usa `featuredOrder` con `1`, `2`, `3` para ordenar el bloque superior y `featuredDescription` para el texto corto. Las fichas sin número se muestran al final. Los empates respetan el orden del catálogo.
+- **Productos digitales.** Usa la ficha `kit-ecommerce-ia` como referencia. Pon la página de venta en `href` y el precio que quieres mostrar en `price`. Si el producto tiene afiliación, añade `affiliate.href` con la invitación y `affiliate.commission` con el texto de la comisión.
 
 ### Imágenes
 - Reemplaza las imágenes en `public/img/`
