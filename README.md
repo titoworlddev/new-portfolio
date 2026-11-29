@@ -81,44 +81,34 @@ portfolio-redesign/
 ## 🚀 Instalación y Desarrollo
 
 ### Prerrequisitos
-- Node.js 18+ 
-- npm, yarn o pnpm
+- Node.js 22.13 o superior
+- pnpm 11.10.0, fijado en `package.json`
 
 ### Instalación
 
 1. **Clona el repositorio**
-   \`\`\`bash
+   ```bash
    git clone https://github.com/titoworlddev/new-portfolio.git
    cd new-portfolio
-   \`\`\`
+   ```
 
 2. **Instala las dependencias**
-   \`\`\`bash
-   npm install
-   # o
-   yarn install
-   # o
+   ```bash
    pnpm install
-   \`\`\`
+   ```
 
-3. **Configura las variables de entorno**
-   \`\`\`bash
-   cp .env.example .env.local
-   \`\`\`
-   
-   Añade tu API key de Resend:
-   \`\`\`env
+3. **Configura Resend si quieres probar el formulario de contacto**
+
+   Crea `.env.local` en la raíz del proyecto con tu clave de Resend.
+
+   ```env
    RESEND_API=tu_api_key_aqui
-   \`\`\`
+   ```
 
 4. **Ejecuta el servidor de desarrollo**
-   \`\`\`bash
-   npm run dev
-   # o
-   yarn dev
-   # o
+   ```bash
    pnpm dev
-   \`\`\`
+   ```
 
 5. **Abre tu navegador**
    
