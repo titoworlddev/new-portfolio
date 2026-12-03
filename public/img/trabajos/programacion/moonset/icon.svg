@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0F24"/>
+      <stop offset="0.4" stop-color="#17203E"/>
+      <stop offset="0.66" stop-color="#37315A"/>
+      <stop offset="0.86" stop-color="#87506A"/>
+      <stop offset="1" stop-color="#D98D6A"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.38" cy="0.36" r="0.7">
+      <stop offset="0" stop-color="#FFF6E4"/>
+      <stop offset="0.6" stop-color="#FFE3BC"/>
+      <stop offset="1" stop-color="#F2C58D"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD6A0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFD6A0" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="tile">
+      <rect x="100" y="100" width="824" height="824" rx="185"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#sky)"/>
+    <circle cx="260" cy="230" r="5" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="760" cy="200" r="4" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="640" cy="300" r="3" fill="#FFFFFF" opacity="0.55"/>
+    <circle cx="830" cy="360" r="4" fill="#FFFFFF" opacity="0.75"/>
+    <path d="M232 700 A 280 280 0 0 1 792 700" fill="none" stroke="#FFF3E6" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 34"/>
+    <path d="M232 700 A 280 280 0 0 1 710 502" fill="none" stroke="#FFE3BC" stroke-opacity="0.6" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="710" cy="502" r="150" fill="url(#glow)"/>
+    <circle cx="710" cy="502" r="62" fill="url(#moon)"/>
+    <path d="M100 760 C 250 690 400 700 540 745 S 820 720 924 690 V924 H100 Z" fill="#241D3B"/>
+    <path d="M100 840 C 280 780 460 790 620 830 S 860 810 924 790 V924 H100 Z" fill="#140F24"/>
+  </g>
+</svg>

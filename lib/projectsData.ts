@@ -11,6 +11,33 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    title: 'Atrévete',
+    text: 'Juego de cartas para iOS y Android pensado para jugar con un solo móvil. Permite combinar mazos de preguntas, retos, confesiones y mímica, ajustar la intensidad y organizar partidas en grupo, en pareja o por equipos. Cada partida se puede jugar por rondas o por puntos.',
+    img: '/img/trabajos/programacion/atrevete/preview.jpg',
+    coverImg: [
+      '/img/trabajos/programacion/atrevete/configuracion.webp',
+      '/img/trabajos/programacion/atrevete/equipos.webp',
+      '/img/trabajos/programacion/atrevete/resultados.webp'
+    ],
+    links: ['https://atrevete.app/'],
+    category: 'movil',
+    stack: ['React Native', 'Expo', 'TypeScript', 'Jest'],
+    selector: 'atrevete'
+  },
+  {
+    title: 'Moonset',
+    text: 'Aplicación de escritorio para macOS, Windows y Linux que permite programar el apagado, el reposo o el reinicio del ordenador. Puedes elegir una cuenta atrás, una hora concreta o esperar a que termine una descarga.\n\nMoonset Remote para Android permite iniciar, pausar o cancelar el temporizador desde el móvil conectado a la misma red Wi-Fi.',
+    img: '/img/trabajos/programacion/moonset/preview.jpg',
+    coverImg: [
+      '/img/trabajos/programacion/moonset/escritorio.webp',
+      '/img/trabajos/programacion/moonset/remote.webp'
+    ],
+    links: ['https://moonsettimer.com/'],
+    category: 'escritorio',
+    stack: ['Tauri', 'React', 'TypeScript'],
+    selector: 'moonset'
+  },
+  {
     title: 'Trillo Budget',
     text: 'Aplicación web para gestionar presupuestos personales de forma sencilla y eficiente. Permite crear categorías, asignar gastos y obtener informes detallados sobre el uso del dinero.',
     img: '/img/trabajos/programacion/trillo-budget/social-preview.webp',
@@ -36,62 +63,6 @@ export const projectsData: Project[] = [
       'vite'
     ],
     selector: 'trillo-budget'
-  },
-  {
-    title: 'GaraGest',
-    text: 'Aplicación web para la gestión integral de talleres mecánicos. Permite administrar órdenes de trabajo, clientes, vehículos, mecánicos e inventario desde un único panel. Incluye agenda, citas rápidas, control de ITVs y generación de documentos imprimibles. Desarrollada con React, TypeScript y Supabase como backend.',
-    img: '/img/trabajos/programacion/garagest/screenshot_001.webp',
-    coverImg: [
-      '/img/trabajos/programacion/garagest/screenshot_001.webp',
-      '/img/trabajos/programacion/garagest/screenshot_002.webp',
-      '/img/trabajos/programacion/garagest/screenshot_003.webp',
-      '/img/trabajos/programacion/garagest/screenshot_004.webp',
-      '/img/trabajos/programacion/garagest/screenshot_005.webp',
-      '/img/trabajos/programacion/garagest/screenshot_006.webp',
-      '/img/trabajos/programacion/garagest/screenshot_007.webp',
-      '/img/trabajos/programacion/garagest/screenshot_008.webp',
-      '/img/trabajos/programacion/garagest/screenshot_009.webp',
-      '/img/trabajos/programacion/garagest/screenshot_010.webp'
-    ],
-    links: [],
-    category: 'web',
-    stack: [
-      'react',
-      'typescript',
-      'tailwind',
-      'supabase',
-      'vite',
-      'html',
-      'css',
-      'typescript'
-    ],
-    selector: 'garagest'
-  },
-  {
-    title: 'AutoReport Pro',
-    text: 'Aplicación web que automatiza la creación de informes de vehículos integrando un modelo de IA que redacta el diagnóstico a partir de los datos y fotos introducidos. Reduce un proceso manual y repetitivo a unos minutos, generando reportes detallados listos para entregar en talleres y concesionarios. Desarrollada con Next.js, TypeScript y Tailwind CSS, integrando APIs de OpenAI (originalmente) y OpenRouter (actualmente) para la generación de contenido automatizado.',
-    img: '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
-    coverImg: [
-      '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
-      '/img/trabajos/programacion/autoreportpro/screenshot_002.webp',
-      '/img/trabajos/programacion/autoreportpro/screenshot_003.webp',
-      '/img/trabajos/programacion/autoreportpro/screenshot_004.webp'
-    ],
-    links: [],
-    category: 'web',
-    stack: [
-      'nextjs',
-      'typescript',
-      'tailwind',
-      'supabase',
-      'openai-api',
-      'openrouter-api',
-      'vite',
-      'html',
-      'css',
-      'typescript'
-    ],
-    selector: 'autoreportpro'
   },
   {
     title: 'Workout Creator',
@@ -151,6 +122,23 @@ export const projectsData: Project[] = [
     selector: 'workout-creator'
   },
   {
+    title: 'Somni',
+    text: 'Aplicación móvil para la ayuda en la relajación y el sueño, ofreciendo una variedad de sonidos y música ambiental. La app permite a los usuarios personalizar su experiencia auditiva para mejorar la calidad del sueño y reducir el estrés, demostrando habilidades en el desarrollo de aplicaciones móviles con React Native y Expo.',
+    img: '/img/trabajos/programacion/somni/somni.webp',
+    coverImg: [
+      'https://play-lh.googleusercontent.com/HoKhwWDw8mcoWcabW57ClHIlQlQ07bByW_tVt9bKNZ5egWL_kB6rvxSlq3IBKGx7d-izOzgNx38TXdfGM2Q-7g=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/eNtT1uGL2OFh91JjUgmbgh1OVO5MIIUJ70ljYga-ezesvqBhnqx2MNnT8B6Wc1ikOU8-0r29MR7WVHAzAhIU4A=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/Rq7QoknKuxxCD3d3P1wlX6VjNjAtjUGTUwoBVGlFSlyiWp1vrYDGtDFebggIhtczaOH4uqJOYQjbd3swQtYs=w2560-h1440-rw',
+      'https://play-lh.googleusercontent.com/zmYkY-RyN21ETAoHIhnmzA2N37m0bjPtp1psb1FnezR7pIQvcjK4e02zNlByLTfFcXwmyBKHKgEOt8Zjnvlr_i4=w2560-h1440-rw'
+    ],
+    links: [
+      'https://play.google.com/store/apps/details?id=com.hayaxelectronics.somni&gl=ES'
+    ],
+    category: 'movil',
+    stack: ['react-native', 'expo', 'css', 'typescript'],
+    selector: 'somni'
+  },
+  {
     title: 'tubuenacompra.es',
     text: 'Plataforma de e-commerce especializada en guías de compra que facilita la toma de decisiones informadas. Gracias a su contenido de calidad, los usuarios reportan una mayor confianza en sus compras. Su diseño responsive y minimalista garantiza una experiencia de usuario cómoda. El proyecto evoluciona constantemente con nuevas guías.',
     img: '/img/trabajos/programacion/tubuenacompra/tubuenacompra.webp',
@@ -159,6 +147,62 @@ export const projectsData: Project[] = [
     category: 'web',
     stack: ['vue', 'bootstrap', 'html', 'css', 'javascript'],
     selector: 'tubuenacompra'
+  },
+  {
+    title: 'GaraGest',
+    text: 'Aplicación web para la gestión integral de talleres mecánicos. Permite administrar órdenes de trabajo, clientes, vehículos, mecánicos e inventario desde un único panel. Incluye agenda, citas rápidas, control de ITVs y generación de documentos imprimibles. Desarrollada con React, TypeScript y Supabase como backend.',
+    img: '/img/trabajos/programacion/garagest/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/garagest/screenshot_001.webp',
+      '/img/trabajos/programacion/garagest/screenshot_002.webp',
+      '/img/trabajos/programacion/garagest/screenshot_003.webp',
+      '/img/trabajos/programacion/garagest/screenshot_004.webp',
+      '/img/trabajos/programacion/garagest/screenshot_005.webp',
+      '/img/trabajos/programacion/garagest/screenshot_006.webp',
+      '/img/trabajos/programacion/garagest/screenshot_007.webp',
+      '/img/trabajos/programacion/garagest/screenshot_008.webp',
+      '/img/trabajos/programacion/garagest/screenshot_009.webp',
+      '/img/trabajos/programacion/garagest/screenshot_010.webp'
+    ],
+    links: [],
+    category: 'web',
+    stack: [
+      'react',
+      'typescript',
+      'tailwind',
+      'supabase',
+      'vite',
+      'html',
+      'css',
+      'typescript'
+    ],
+    selector: 'garagest'
+  },
+  {
+    title: 'AutoReport Pro',
+    text: 'Aplicación web que automatiza la creación de informes de vehículos integrando un modelo de IA que redacta el diagnóstico a partir de los datos y fotos introducidos. Reduce un proceso manual y repetitivo a unos minutos, generando reportes detallados listos para entregar en talleres y concesionarios. Desarrollada con Next.js, TypeScript y Tailwind CSS, integrando APIs de OpenAI (originalmente) y OpenRouter (actualmente) para la generación de contenido automatizado.',
+    img: '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
+    coverImg: [
+      '/img/trabajos/programacion/autoreportpro/screenshot_001.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_002.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_003.webp',
+      '/img/trabajos/programacion/autoreportpro/screenshot_004.webp'
+    ],
+    links: [],
+    category: 'web',
+    stack: [
+      'nextjs',
+      'typescript',
+      'tailwind',
+      'supabase',
+      'openai-api',
+      'openrouter-api',
+      'vite',
+      'html',
+      'css',
+      'typescript'
+    ],
+    selector: 'autoreportpro'
   },
   {
     title: 'LiliMoo',
@@ -208,23 +252,6 @@ export const projectsData: Project[] = [
     category: 'web',
     stack: ['vue', 'html', 'css', 'javascript', 'tailwind'],
     selector: 'pixeldiet'
-  },
-  {
-    title: 'Somni',
-    text: 'Aplicación móvil para la ayuda en la relajación y el sueño, ofreciendo una variedad de sonidos y música ambiental. La app permite a los usuarios personalizar su experiencia auditiva para mejorar la calidad del sueño y reducir el estrés, demostrando habilidades en el desarrollo de aplicaciones móviles con React Native y Expo.',
-    img: '/img/trabajos/programacion/somni/somni.webp',
-    coverImg: [
-      'https://play-lh.googleusercontent.com/HoKhwWDw8mcoWcabW57ClHIlQlQ07bByW_tVt9bKNZ5egWL_kB6rvxSlq3IBKGx7d-izOzgNx38TXdfGM2Q-7g=w2560-h1440-rw',
-      'https://play-lh.googleusercontent.com/eNtT1uGL2OFh91JjUgmbgh1OVO5MIIUJ70ljYga-ezesvqBhnqx2MNnT8B6Wc1ikOU8-0r29MR7WVHAzAhIU4A=w2560-h1440-rw',
-      'https://play-lh.googleusercontent.com/Rq7QoknKuxxCD3d3P1wlX6VjNjAtjUGTUwoBVGlFSlyiWp1vrYDGtDFebggIhtczaOH4uqJOYQjbd3swQtYs=w2560-h1440-rw',
-      'https://play-lh.googleusercontent.com/zmYkY-RyN21ETAoHIhnmzA2N37m0bjPtp1psb1FnezR7pIQvcjK4e02zNlByLTfFcXwmyBKHKgEOt8Zjnvlr_i4=w2560-h1440-rw'
-    ],
-    links: [
-      'https://play.google.com/store/apps/details?id=com.hayaxelectronics.somni&gl=ES'
-    ],
-    category: 'movil',
-    stack: ['react-native', 'expo', 'css', 'typescript'],
-    selector: 'somni'
   },
   {
     title: 'Random X App',
@@ -315,53 +342,5 @@ export const projectsData: Project[] = [
     category: 'web',
     stack: ['react', 'html', 'css', 'javascript'],
     selector: 'qrcodecreator'
-  },
-  {
-    title: 'Password Generator',
-    text: 'Aplicación con Vue.js para la generación de contraseñas seguras y personalizables. Su función para crear claves a partir de frases mnemotécnicas ofrece un balance entre seguridad y facilidad de memorización, resolviendo una necesidad común de los usuarios. Un proyecto enfocado en la seguridad y la usabilidad.',
-    img: 'https://github.com/titoworlddev/password-generator/blob/master/screenshot.png?raw=true',
-    coverImg:
-      'https://github.com/titoworlddev/password-generator/blob/master/screenshot.png?raw=true',
-    links: [
-      'https://github.com/titoworlddev/password-generator',
-      'https://autopassgen.netlify.app/'
-    ],
-    category: 'web',
-    stack: ['vue', 'html', 'css', 'javascript'],
-    selector: 'passwordgenerator'
-  },
-  {
-    title: 'Giffy from midudev',
-    text: 'Proyecto realizado durante un curso intensivo de React para consolidar conocimientos avanzados. Se aplicaron conceptos como Custom Hooks, Context API, Lazy Loading, testing con Jest y optimización de rendimiento con React.memo. Un excelente ejemplo de mi compromiso con el aprendizaje continuo y las mejores prácticas.',
-    img: 'https://github.com/titoworlddev/curso-react-midudev-giffy/raw/master/screenshot.jpg',
-    coverImg:
-      'https://github.com/titoworlddev/curso-react-midudev-giffy/raw/master/screenshot.jpg',
-    links: [
-      'https://github.com/titoworlddev/curso-react-midudev-giffy',
-      'https://giffytitoworlddev.netlify.app/'
-    ],
-    category: 'web',
-    stack: [
-      'react',
-      'reactcontext',
-      'reactrouter',
-      'testinglibrary',
-      'jest',
-      'html',
-      'css',
-      'javascript'
-    ],
-    selector: 'giffy'
-  },
-  {
-    title: 'FilMe',
-    text: 'Aplicación móvil con Flutter que consume la API de The Movie DB. El proyecto destaca por su interfaz de usuario atractiva, con carruseles de imágenes, animaciones (Hero Animation) y un motor de búsqueda funcional, ofreciendo a los usuarios una experiencia fluida para descubrir y explorar películas.',
-    img: 'https://github.com/titoworlddev/filmme/blob/master/screenshot-full.jpg?raw=true',
-    coverImg:
-      'https://github.com/titoworlddev/filmme/blob/master/screenshot-full.jpg?raw=true',
-    links: ['https://github.com/titoworlddev/filmme'],
-    category: 'movil',
-    stack: ['dart', 'flutter'],
-    selector: 'filmme'
   }
 ];

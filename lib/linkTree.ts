@@ -131,14 +131,40 @@ export const linkTreeSections: LinkTreeSection[] = [
     id: 'aplicaciones',
     title: 'Mis aplicaciones',
     items: [
-      appFromProject('trillo-budget', {
+      appFromProject('atrevete', {
+        host: 'atrevete.app',
         featured: true,
         featuredOrder: 2,
+        featuredDescription: 'Juego de cartas para grupos, parejas y equipos.',
+        actionLabel: 'Ver Atrévete',
+        description: 'Juego móvil de cartas para grupos, parejas y equipos.',
+        image: '/img/trabajos/programacion/atrevete/icon.png'
+      }),
+      appFromProject('trillo-budget', {
+        featured: true,
+        featuredOrder: 4,
         featuredDescription: 'Presupuesto mensual 50/30/20.',
         host: 'trillobudget.com',
         actionLabel: 'Ver Trillo Budget',
         description:
           'Organiza tus ingresos, gastos y ahorro en una sola vista con la regla 50/30/20.'
+      }),
+      appFromProject('somni', {
+        ...googlePlay,
+        featured: true,
+        featuredOrder: 3,
+        featuredDescription: 'Relájate y duerme mejor.',
+        description: 'Combina sonidos ambientales para relajarte y dormir.'
+      }),
+      appFromProject('moonset', {
+        host: 'moonsettimer.com',
+        featured: true,
+        featuredOrder: 5,
+        featuredDescription: 'Apagado y reposo del ordenador desde Android.',
+        actionLabel: 'Ver Moonset',
+        description:
+          'Programa el apagado o el reposo del ordenador y controla el temporizador desde Android.',
+        image: '/img/trabajos/programacion/moonset/icon.svg'
       }),
       appFromProject('randomx', {
         ...googlePlay,
@@ -150,19 +176,6 @@ export const linkTreeSections: LinkTreeSection[] = [
         ...googlePlay,
         description: 'Calculadora básica y científica para el día a día.',
         image: '/img/trabajos/programacion/operit/operit-presentation.webp'
-      }),
-      appFromProject('somni', {
-        ...googlePlay,
-        featured: true,
-        featuredOrder: 3,
-        featuredDescription: 'Relájate y duerme mejor.',
-        description: 'Combina sonidos ambientales para relajarte y dormir.'
-      }),
-      appFromProject('pixeldiet', {
-        host: 'pixeldiet.vercel.app',
-        actionLabel: 'Abrir aplicación web',
-        description:
-          'Comprime tus imágenes desde el navegador para que ocupen menos.'
       })
     ]
   },
