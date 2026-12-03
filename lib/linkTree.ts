@@ -117,7 +117,7 @@ export const linkTreeSections: LinkTreeSection[] = [
         description:
           'Guía y prompts para convertir tus fotos de proveedor en una galería de ocho imágenes con ChatGPT o Gemini.',
         image: '/img/productos/kit-ecommerce-ia.webp',
-        price: '19 € · Pago único',
+        price: '14,90 € · Pago único',
         href: 'https://kit-ecommerce-ia.pages.dev/',
         actionLabel: 'Descubrir la guía',
         affiliate: {
