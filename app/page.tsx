@@ -27,14 +27,14 @@ import { generateCV } from '@/app/actions/generate-cv';
 import { prepareCVData } from '@/lib/cv-data';
 import { useActionState } from 'react';
 import { personalData } from '@/lib/personal-data';
-import { projectsData } from '@/lib/projectsData';
+import { projectsData, type Project } from '@/lib/projectsData';
 import { skills } from '@/lib/skills';
 import { coursesAndCertifications } from '@/lib/coursesAndCertifications';
 import { workExperience } from '@/lib/workExperience';
 
 export default function Portfolio() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  const [selectedProject, setSelectedProject] = useState<any>(null);
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isGeneratingCV, setIsGeneratingCV] = useState(false);
@@ -87,14 +87,7 @@ export default function Portfolio() {
     }
   };
 
-  const webProjects = projectsData.filter(
-    (project: any) => project.category === 'web'
-  );
-  const mobileProjects = projectsData.filter(
-    (project: any) => project.category === 'movil'
-  );
-
-  const handleProjectClick = (project: any) => {
+  const handleProjectClick = (project: Project) => {
     setSelectedProject(project);
     setIsModalOpen(true);
   };
@@ -323,71 +316,31 @@ export default function Portfolio() {
             </h2>
           </div>
 
-          <>
-            {/* Web Projects */}
-            <div className="mb-12 sm:mb-16">
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-6 sm:mb-8 underline decoration-teal-400">
-                Web
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                {webProjects.map((project: any, index) => (
-                  <div
-                    key={index}
-                    className="cursor-pointer"
-                    onClick={() => handleProjectClick(project)}
-                  >
-                    <Card className="group bg-slate-800/50 backdrop-blur-sm border-slate-700/50 hover:border-teal-400/50 transition-all duration-500 overflow-hidden h-full rounded-xl">
-                      <div className="relative overflow-hidden rounded-t-xl">
-                        <img
-                          src={project.img || '/placeholder.svg'}
-                          alt={project.title}
-                          className="w-full h-48 object-cover object-top group-hover:scale-110 transition-transform duration-500"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                      </div>
-                      <div className="p-4 sm:p-6">
-                        <h4 className="text-lg sm:text-xl font-bold mb-2 text-white group-hover:text-teal-400 transition-colors text-center">
-                          {project.title}
-                        </h4>
-                      </div>
-                    </Card>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+            {projectsData.map(project => (
+              <div
+                key={`${project.selector}-${project.title}`}
+                className="cursor-pointer"
+                onClick={() => handleProjectClick(project)}
+              >
+                <Card className="group bg-slate-800/50 backdrop-blur-sm border-slate-700/50 hover:border-teal-400/50 transition-all duration-500 overflow-hidden h-full rounded-xl">
+                  <div className="relative overflow-hidden rounded-t-xl">
+                    <img
+                      src={project.img || '/placeholder.svg'}
+                      alt={project.title}
+                      className="w-full h-48 object-cover object-top group-hover:scale-110 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                   </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Mobile Projects */}
-            <div>
-              <h3 className="text-xl sm:text-2xl font-bold text-slate-200 mb-6 sm:mb-8 underline decoration-teal-400">
-                Móvil
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                {mobileProjects.map((project: any, index) => (
-                  <div
-                    key={index}
-                    className="cursor-pointer"
-                    onClick={() => handleProjectClick(project)}
-                  >
-                    <Card className="group bg-slate-800/50 backdrop-blur-sm border-slate-700/50 hover:border-teal-400/50 transition-all duration-500 overflow-hidden h-full rounded-xl">
-                      <div className="relative overflow-hidden rounded-t-xl">
-                        <img
-                          src={project.img || '/placeholder.svg'}
-                          alt={project.title}
-                          className="w-full h-48 object-cover object-top group-hover:scale-110 transition-transform duration-500"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                      </div>
-                      <div className="p-4 sm:p-6">
-                        <h4 className="text-lg sm:text-xl font-bold mb-2 text-white group-hover:text-teal-400 transition-colors text-center">
-                          {project.title}
-                        </h4>
-                      </div>
-                    </Card>
+                  <div className="p-4 sm:p-6">
+                    <h3 className="text-lg sm:text-xl font-bold mb-2 text-white group-hover:text-teal-400 transition-colors text-center">
+                      {project.title}
+                    </h3>
                   </div>
-                ))}
+                </Card>
               </div>
-            </div>
-          </>
+            ))}
+          </div>
         </div>
       </section>
 
